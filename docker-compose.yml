@@ -9,14 +9,14 @@ services:
       MARIADB_PASSWORD: ${MYSQL_PASSWORD}
     volumes:
       - db_data:/var/lib/mysql
-wordpress:
+  wordpress:
     image: wordpress:latest
     restart: unless-stopped
     depends_on:
       - db
     ports:
       - "8080:80"
- environment:
+    environment:
       WORDPRESS_DB_HOST: db:3306
       WORDPRESS_DB_NAME: ${MYSQL_DATABASE}
       WORDPRESS_DB_USER: ${MYSQL_USER}
