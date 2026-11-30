@@ -2,8 +2,8 @@
 
 ![CI](https://github.com/Nadyashafira03/-tugas-ci-cd-minggu10-/actions/workflows/compose-check.yml/badge.svg)
 
-**Nama:** Nadya Shafira Maulidya
-**NIM:** 202557201001
+**Nama:** Nadya Shafira Maulidya  
+**NIM:** 202557201001  
 **Mata kuliah:** Teknologi Open Source
 
 ## Deskripsi
